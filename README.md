@@ -103,7 +103,7 @@ Implementation of the Transactional Outbox Pattern using Java and Spring Boot.
 ## 📫 Connect With Me
 
 - GitHub: https://github.com/saishsanas
-- LinkedIn: *(Add your LinkedIn profile URL here)*
+- LinkedIn: https://www.linkedin.com/in/saish-sanas-48932433a/ 
 
 ---
 
